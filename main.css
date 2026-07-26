@@ -1,0 +1,19 @@
+.div1{
+  color:white;
+  background-color: rgb(41, 41, 184);
+  text-align: center;
+  padding:40px;
+  box-shadow: 0 4px 10px gray;
+  margin: 20px;
+}
+.div2{
+  padding: 30px;
+  background-color: bisque;
+}
+.remove{
+  color:rgb(229, 227, 221);
+}
+
+.heading{
+  color:#160505;
+}

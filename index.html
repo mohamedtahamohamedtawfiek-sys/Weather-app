@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Todo App</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container py-5">
+
+    <div class="card bg-primary text-white shadow-lg border-0 mb-4">
+        <div class="card-body text-center py-5">
+
+            <h3 id="weather-city">المنيا</h3>
+
+            <h1 id="weather-temp" class="display-1 fw-bold">
+                --°C
+            </h1>
+
+            <p id="weather-desc" class="fs-5">
+                جاري تحميل الطقس...
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Row -->
+    <div class="row g-4">
+
+        <!-- Task List -->
+        <div class="col-md-8">
+
+            <div class="card shadow border-0">
+
+                <div class="card-header bg-white">
+                    <h3 class="mb-0">المهام</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+
+                        <button
+                            id="clear-all-btn"
+                            class="btn btn-outline-danger">
+                            مسح الكل
+                        </button>
+
+                    </div>
+                    <div id="tasks-container"></div>
+                    <div class="remove" ></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow border-0">
+
+                <div class="card-header bg-white">
+                    <h3 class="mb-0">
+                        إضافة مهمة جديدة
+                    </h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form id="task-form">
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                اسم المهمة
+                            </label>
+
+                            <input
+                                type="text"
+                                id="task-input"
+                                class="form-control"
+                                placeholder="اكتب اسم المهمة">
+
+                        </div>
+
+                        <div class="mb-4">
+
+                            <label class="form-label">
+                                الأولوية
+                            </label>
+
+                            <select
+                                id="task-priority"
+                                class="form-select">
+
+                                <option>High</option>
+                                <option>Medium</option>
+                                <option>Low</option>
+
+                            </select>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn btn-dark w-100" id="addTask">
+
+                            إضافة المهمة
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/bootstrap.bundle.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
